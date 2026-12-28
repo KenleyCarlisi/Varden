@@ -3,4 +3,4 @@
 read my lore
 
 start here
-[Creation](/Creation_Myth.md)
+[Creation](/creation_myth.md)
