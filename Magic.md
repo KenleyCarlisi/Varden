@@ -1,6 +1,6 @@
 # Magic of Arche
 
-[other file link example](/example.md)
+[other file link example](./example.md)
 
 --- 
 
