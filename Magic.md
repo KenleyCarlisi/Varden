@@ -17,7 +17,7 @@
 
 | Przykładowy Conjurer | |
 |----------|:-------------:|
-|  <img src="Haisenberg.png" width="200" > |
+|  <img src="./Images/Haisenberg.png" width="200" > |
 | Name |    Włodzimierz Biały   |
 | Age | 69 |
 
