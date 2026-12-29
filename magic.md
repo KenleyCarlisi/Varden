@@ -4,16 +4,21 @@
 
 --- 
 
-## Spis treści
+## Knows form of magic
 1. [Arche](#arche)
-    1. [Conjuration](#conjuration)
-    1. [Inscription](#inscription)
+2. [Conjuration](#conjuration)
+3. [Inscription](#inscription)
+4. [Blessings](#blessings)
+5. [Curses](#curses)
+6. [Moon Light](#moonlight)
 
 ---
 
 
 
-# Arche
+## <span style="color:#aabbff">Arche</span>
+
+.
 
 | Przykładowy Conjurer | |
 |----------|:-------------:|
@@ -21,23 +26,46 @@
 | Name |    Włodzimierz Biały   |
 | Age | 69 |
 
-## Conjuration
+## <span style="color:#aabbff">Conjuration</span>
 
 “Conjuration is the art of creation, the hardest part in every mage journey and The Answer. Arche, this is the primordial matter that created the world. Conscious minds can shape it into anything they want. Knowledge is the key, understanding of properties of the element makes one able to conjure it into existence with Arche. And more complex is something the harder it is to create and more knowledge it requires.”
 
-~”Basics of Conjurations” by Marley Arsh 1-5:1
+~”Basics of Conjurations” by [Marley Arsh](/characters/marley_arsh.md) 1-5:1
 
  “Arche can be also shaped into physical material of itself, in other words, crystalized. This act makes very unstable , short living, and durable matter that can have any shape. When a conjurer shape arche into its crystal form they need to supply it with great amount of new arche before it crystalized body shatters and send pieces of arche around, making them hard to gather and reuse. This problem is the main focus of most of the researchers to keep this crystalized form stable. Results of those studies gave us items and weapons that were carefully crafter and many protective and stabilizing runes were inscribed onto them. Keep in mind this may be the future of magic weapons, for crystalized arche is almost indestructible and will serve as tool of future.
 
 ~”Basics of Conjurations” by Marley Arsh 7-14:6
 
 
-## Inscription
+## <span style="color:#aabbff">Inscription</span>
 
 “Inscribers, also called in the old times Rune Carvers are people who document and craft new runes and inscriptions, which are, in short terms, special symbols that were giver power and purpose by peoples believes. Those who study them know that it dose not matter what you made, but if your creation will be understood by others and feels right in its purpose. Simple shape can hold same power as complicated one, but only human believe can give it that power. And people are simple creatures, even if you know the truth it is not enough, you need people to trust you in your creation, so it is good to make it unnecessarily complicated for simple folks to trust mages.”
 
-~”Inscriptions and Runes” by Cronii of Valoney 1-7:1
+~”Inscriptions and Runes” by [Cronii of Valoney](/characters/cronii.md) 1-7:1
 
 “Same shapes can hold different powers but it is very risky to convince people that the same thing they saw twice poses two different properties, which can result in both merging into one symbol of dual nature, being cancelled because of confusion or any mixing in they work.:
 
 ~”Inscriptions and Runes” by Cronii of Valoney 4-6:6
+
+## <span style="color:#aabbff">Blessings</span>
+
+A power of light and holy, people who are chosen to poses this power are ment for great service for [Dairos](/gods.md#dairos), heal and shield those in harm and need.
+
+“One shall be Blessed by Dairos according to his ways of life and accomplishments. Those who were blessed carry a part of our God and shall perform miracles in his name. Blessings are given and can’t be taken, they are act of trust in our devotion and good intentions. Single person can hold onto only one Blessing and it can’t change, miracle once giver will stay forever.”
+
+~[Varol Koitywa](/characters/varol.md), Pope of the Vernia
+
+
+## <span style="color:#aabbff">Curses</span>
+
+Simmilar to Blessings, curses are abilities, powers given by [Aze'kar](/gods.md#azekar). One must sacrifice something in a way to obtain a Curse. With this powers one can only harm and bend minds of others to their will and corruptions.
+
+“Those Cursed by Aze’Kar are dangerous people, their ways are twisted and evil. Curses are sings of corruption. Even if they may seem similar for simple people, unlike our miraculous gifts, Curses must be willingly obtained, a wicked sacrifice will take your humanity and bring you power of darkness from the Depths. Those who wield a Curse shall never enter divine city on the World Tree crown and will suffer eternity in the Depths with their forsaken God”
+
+~Varol Koitywa, Pope of the Vernia
+
+## <span style="color:#aabbff">Moonlight</span>
+
+“Don’t be fooled child, not only Dairos and Aze’kar hold power they will give to mortals. Those chosen by our lady Luna will be granted what was destined to mankind. Her priests and priestesses shall hold to her Cold Flames, silver flames to burn creatures of evil, they can't harm living people. Her champions shall wield Moonlight Blades, swords that can cut ethereal beings, wraiths.”
+
+~[High priestess Lalu’nera](/characters/lalu.md), Voice of the Moon
