@@ -1,6 +1,6 @@
 # <span style="color:#aabbff">Professor Cronii of Valoney</span>
 
-Cronii is the curreny head of [Valoney's Colleage of Archanists](/places/magicschool.md) and teaches [Inscription](/magic.md#inscription) by her own books she wrote in 1081 [A.S.](/timeline.md#anno-stellarum-as) as her thesis.
+Cronii is the curreny head of [Valoney's College of Archanists](/places/magicschool.md) and teaches [Inscription](/magic.md#inscription) by her own books she wrote in 1081 [A.S.](/timeline.md#anno-stellarum-as) as her thesis.
 
 Born 1031 A.S. Still alive
 

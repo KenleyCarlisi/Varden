@@ -6,7 +6,7 @@ Born 192 A.S. Died 252 A.S.
 
 ## <span style="color:#aabbff">First Archeanist</span>
 
-During his years of study he standardize the basics of Archshaping and turn overlooked branch of magic into one of most important and researched studies in [Valoney's Colleage of Archanists](/places/magicschool.md).
+During his years of study he standardize the basics of Archshaping and turn overlooked branch of magic into one of most important and researched studies in [Valoney's College of Archanists](/places/magicschool.md).
 
 To this day Marley is knows as The First Archeanist and his ststue stand next to other mages known as Phillars of Achremutation where every single one of them introduce some new revolutionise discovery.
 
@@ -22,7 +22,7 @@ To this day Marley is knows as The First Archeanist and his ststue stand next to
 
 ### "Blades of Moonlight" 238 A.S. 
 
-~ Lesser known and unfinished work on corelation between Moonlight Blades and Achreshaping
+~ Lesser known and unfinished work on corelation between [Moonlight Blade](/items/moonblade.md) Blades and Achreshaping
 
 ### "Archemory" 251 A.S.
 

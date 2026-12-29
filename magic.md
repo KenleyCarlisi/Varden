@@ -20,9 +20,11 @@
 
 ## <span style="color:#aabbff">Arche and Archeanists</span>
 
-.
+Archeanists are people who can controll Arche, primordial matter and shape it.
 
-| Averge Archanist | |
+Arche is harvested from [Stars](/items/star.md) and kept in special crystals that can hold it for Archeanists to use anytime they need.
+
+| Averge Archeanist | |
 |----------|:-------------:|
 |  <img src="./images/haisenberg.png" width="200" > |
 | Name |    Włodzimierz Biały   |
@@ -76,6 +78,6 @@ Simmilar to Blessings, curses are abilities, powers given by [Aze'kar](/gods.md#
 
 ## <span style="color:#aabbff">Moonlight</span>
 
-“Don’t be fooled child, not only Dairos and Aze’kar hold power they will give to mortals. Those chosen by our lady Luna will be granted what was destined to mankind. Her priests and priestesses shall hold to her Cold Flames, silver flames to burn creatures of evil, they can't harm living people. Her champions shall wield Moonlight Blades, swords that can cut ethereal beings, wraiths.”
+“Don’t be fooled child, not only Dairos and Aze’kar hold power they will give to mortals. Those chosen by our lady Luna will be granted what was destined to mankind. Her priests and priestesses shall hold to her Cold Flames, silver flames to burn creatures of evil, they can't harm living people. Her champions shall wield [Moonlight Blade](/items/moonblade.md) Blades, swords that can cut ethereal beings, wraiths.”
 
 ~[High priestess Lalu’nera](/characters/lalu.md), Voice of the Moon
