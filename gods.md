@@ -1,7 +1,7 @@
 # <span style="color:#aabbff">Gods</span>
 This panel is about Gods of Varden and how they can be cathegorized in different cathegories depending on their origin.
 
-## Spis treści
+## Contents
 1. [First Gods](#arche)
     1. [Dairso](#dairos)
     1. [Aze'kar](#azekar) 
