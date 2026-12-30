@@ -4,12 +4,12 @@ This panel is about Gods of Varden and how they can be cathegorized in different
 ## Contents
 1. [First Gods](#arche)
     1. [Dairso](#dairos)
-    1. [Aze'kar](#azekar) 
-1. [Divine Children](#divine-children)
+    2. [Aze'kar](#azekar) 
+2. [Divine Children](#divine-children)
     1. [Sol](#sol)
-    1. [Luna](#luna)
-1. [Patrons](#patrons)
-1. [Eldrich](#eldrich-monsters)
+    2. [Luna](#luna)
+3. [Patrons](#patrons)
+4. [Eldrich](#eldrich-monsters)
 
 # <span style="color:#aabbff">First Gods</span>
 
@@ -35,7 +35,7 @@ Divine Smith and child of Dairos, he travels with his blazing smith across the s
 
 ## <span style="color:#aabbff">Luna</span>
 
-Luna, dauther of both Dairos and Aze'kar is Goddes standing between her fathers as duality of their powers, unable to life in either domains for too long. She travels the sky behind her brother Sol and marks time wit him. As Sol marks days, Luna shines and dims in a cycle known as Month. She is the Mother Goddess of [Elfs](/races/elf.md) and their guardian.
+Luna, dauther of both Dairos and Aze'kar is Goddes standing between her fathers as duality of their powers, unable to life in either domains for too long. She travels the sky behind her brother Sol and marks time wit him. As Sol marks days, Luna shines and dims in a cycle known as Month. She is the Mother Goddess of [Elvs](/races/elv.md) and their guardian.
 
 # <span style="color:#aabbff">Patrons</span>
 

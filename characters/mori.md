@@ -6,8 +6,12 @@ Morigan, usually called Mori is the [Archeanist](/magic.md#arche-and-archeanists
 
 Mori is a cheereful and energetic person, dreaming of traveling across the world and visiting all different kinds of places living an adventurer's life just like in all the books she read in college. With time she prepared herself for this style of life, catching on many different skills that could benefit her on the road, cooking, fishing, basics of bushcraft, even made a copy of short handbook about mushrooms and berries.
 
+### <span style="color:#aabbff">Motivations</span>
+
 She mostly focus her intrests around convenience from Inscriptions and jewerly. Big portion of her budget is exchange into new pieces of gold like her multiple earings, necckleses, bracelets or special set of toe ring made specicially for her.
 Intrest in gold is also visible in her equipment, as mages as gifted metal pieces of mostly decorative armor with Arche crystals, she paid extra for her's to be covered in thin layer of gold. This fixation could also be reason why she had to pick up on skills that will allow her to survive without buying food.
+
+### <span style="color:#aabbff">Fashion</span>
 
 Questionable sens of fashion shows what is most important for her in look, big amount of jewerly and overdetailed additions to cover her hands and feet with always painted long nails usually stands out from her long and simple, sometimes rather old, skirts and minimalistic tops covering only her top part of torso. Shoes, warmer clothes or anything that covers her arms barely shows up in her everyday outfits. This leads to her being regually sick or avoiding leaving her room during winter, or traveling north.
 
