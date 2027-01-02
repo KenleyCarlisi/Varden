@@ -1,4 +1,4 @@
-## <span style="color:#aabbff">Moonlight Blade</span>
+# <span style="color:#aabbff">Moonlight Blade</span>
 
 A sword gifted by Luna by her Voice for chosen champions.
 
